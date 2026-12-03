@@ -18,6 +18,8 @@ Contoso is a fictional company. The policy documents and tickets are made up for
 | [helpdesk-mcp/helpdesk-tests.csv](helpdesk-mcp/helpdesk-tests.csv) | 10-question evaluation test set for Copilot Studio |
 | [helpdesk-mcp/policies/](helpdesk-mcp/policies/) | Three fictional policy documents to upload as knowledge |
 
+**Starting the demo on the day:** see [SETUP.md](SETUP.md).
+
 ## Run the MCP server
 
 ```powershell
