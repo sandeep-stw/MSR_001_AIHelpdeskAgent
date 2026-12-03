@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# Screen recordings: large, and they show account details
+helpdesk-mcp/recordings/
