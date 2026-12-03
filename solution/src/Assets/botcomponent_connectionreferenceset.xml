@@ -1,0 +1,5 @@
+<botcomponent_connectionreferenceset>
+  <botcomponent_connectionreference botcomponentid.schemaname="cr975_contosohelpdesk_R8p7CD.tool.ContosoHelpdeskTickets_UMV" connectionreferenceid.connectionreferencelogicalname="cr975_contosohelpdesk_R8p7CD.cr.shared_new-5fcontoso.11f8576803594c56ada2be4b2b7ca887">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+</botcomponent_connectionreferenceset>

@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr975_contosohelpdesk_R8p7CD.skill.access-reset_0YM">
+  <componenttype>9</componenttype>
+  <description>Use when an employee is locked out of their account or cannot access a business system such as SAP, Workday or Dynamics 365.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>access-reset</name>
+  <parentbotid>
+    <schemaname>cr975_contosohelpdesk_R8p7CD</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

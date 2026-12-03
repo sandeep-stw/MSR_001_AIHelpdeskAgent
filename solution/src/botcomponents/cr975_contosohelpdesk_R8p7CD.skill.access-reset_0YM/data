@@ -1,0 +1,13 @@
+kind: InlineAgentSkill
+content: |-
+  ---
+  name: access-reset
+  description: Use when an employee is locked out of their account or cannot access a business system such as SAP, Workday or Dynamics 365.
+  ---
+  <!-- bic:source=blank -->
+  1. Confirm the employee's work email.
+  2. Confirm which system they cannot access and what they see (error message or lockout).
+  3. Raise a ticket with the create_ticket tool: category "IT", priority "High", title "Access reset: <system>", and the details in the description.
+  4. Give the ticket ID and say the Service Desk target for High priority access tickets is 4 business hours.
+  5. Remind them the Service Desk will never ask for their password.
+authoringSource: Blank

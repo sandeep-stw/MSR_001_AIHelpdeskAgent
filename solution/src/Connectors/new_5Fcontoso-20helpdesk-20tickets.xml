@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Connector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <connectorid>24b45cde-a4a7-42be-8275-554737eee17a</connectorid>
+  <description>Create, look up and update IT and HR helpdesk tickets for Contoso employees.</description>
+  <displayname>Contoso Helpdesk Tickets</displayname>
+  <iconbrandcolor></iconbrandcolor>
+  <name>new_5Fcontoso-20helpdesk-20tickets</name>
+  <connectortype>1</connectortype>
+  <openapidefinition>/Connector/new_5Fcontoso-20helpdesk-20tickets_openapidefinition.json</openapidefinition>
+  <policytemplateinstances>/Connector/new_5Fcontoso-20helpdesk-20tickets_policytemplateinstances.json</policytemplateinstances>
+  <iconblob>/Connector/new_5Fcontoso-20helpdesk-20tickets_iconblob.Png</iconblob>
+</Connector>

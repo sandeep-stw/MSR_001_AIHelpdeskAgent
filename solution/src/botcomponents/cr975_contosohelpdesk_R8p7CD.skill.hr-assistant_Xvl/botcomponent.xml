@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr975_contosohelpdesk_R8p7CD.skill.hr-assistant_Xvl">
+  <componenttype>9</componenttype>
+  <description>Use for HR questions and requests from Contoso employees: annual, parental and sick leave, payroll and tax codes, benefits, and working from another country. Answers from HR policy and raises HR tickets.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>hr-assistant</name>
+  <parentbotid>
+    <schemaname>cr975_contosohelpdesk_R8p7CD</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

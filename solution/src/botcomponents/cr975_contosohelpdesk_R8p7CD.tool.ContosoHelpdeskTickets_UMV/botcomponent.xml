@@ -1,0 +1,10 @@
+<botcomponent schemaname="cr975_contosohelpdesk_R8p7CD.tool.ContosoHelpdeskTickets_UMV">
+  <componenttype>9</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Contoso Helpdesk Tickets</name>
+  <parentbotid>
+    <schemaname>cr975_contosohelpdesk_R8p7CD</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

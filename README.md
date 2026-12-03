@@ -46,4 +46,21 @@ Use `https://<tunnel>-8000.<region>.devtunnels.ms/mcp/` (with the trailing slash
 4. Knowledge → upload the three files from `policies/`.
 5. Evaluate → import `helpdesk-tests.csv` and run.
 
+## Or import the solution
+
+[solution/](solution/) has the agent exported from Copilot Studio as a Power Platform solution:
+
+- `ContosoHelpdesk_1_0_0_0.zip`: unmanaged solution, ready to import
+- `src/`: the same solution unpacked with `pac solution unpack`, so changes are readable in Git
+
+It contains the agent, its three skills, the MCP tool, the **Contoso Helpdesk Tickets** custom connector and a connection reference. Knowledge files are not included; upload them after import.
+
+The connector's host is a placeholder (`your-tunnel-8000.your-region.devtunnels.ms`). Before importing, either edit `src/Connectors/*_openapidefinition.json` and repack:
+
+```powershell
+pac solution pack --zipfile solution\ContosoHelpdesk_1_0_0_0.zip --folder solution\src --packagetype Unmanaged
+```
+
+or import as is and change the host afterwards in Power Apps → Custom connectors → Contoso Helpdesk Tickets. Then import in Power Apps → Solutions → Import solution, create the connection when asked, and open the agent in Copilot Studio.
+
 Authentication None is for the demo only. Use API key or OAuth 2.0 for anything real.

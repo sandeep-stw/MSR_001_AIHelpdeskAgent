@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr975_contosohelpdesk_R8p7CD.skill.it-support_gSD">
+  <componenttype>9</componenttype>
+  <description>Use for IT problems and requests from Contoso employees: laptops, VPN (Contoso Connect), software installs, accounts and lost or stolen devices. Troubleshoots from IT policy and raises, checks or updates IT tickets.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>it-support</name>
+  <parentbotid>
+    <schemaname>cr975_contosohelpdesk_R8p7CD</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>
